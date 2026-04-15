@@ -1,0 +1,10 @@
+{"timestamp":"2026-04-14T09:37:31.650Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-14T09:39:31.726Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.99628546952366,"heapUsed":224389384,"heapTotal":226664448,"rss":327901184}}
+{"timestamp":"2026-04-14T09:40:15.413Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-14T09:42:15.420Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.67786134746983,"heapUsed":224443664,"heapTotal":227450880,"rss":326758400}}
+{"timestamp":"2026-04-14T09:45:22.898Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-14T09:45:31.343Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-14T09:45:45.407Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-14T09:47:45.416Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.45788160373613,"heapUsed":228512520,"heapTotal":232091648,"rss":331612160}}
+{"timestamp":"2026-04-14T09:54:08.905Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.98717011849878,"heapUsed":231297888,"heapTotal":233664512,"rss":335450112}}
+{"timestamp":"2026-04-14T09:59:08.909Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.12787217309523,"heapUsed":234744952,"heapTotal":236810240,"rss":339546112}}

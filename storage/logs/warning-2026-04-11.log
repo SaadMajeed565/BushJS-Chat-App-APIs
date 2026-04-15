@@ -1,0 +1,29 @@
+{"timestamp":"2026-04-11T10:07:12.916Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T10:36:04.035Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T10:41:39.760Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T10:43:39.765Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.57791338712514,"heapUsed":229566352,"heapTotal":232878080,"rss":331108352}}
+{"timestamp":"2026-04-11T10:48:39.767Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":97.8626436266197,"heapUsed":230466056,"heapTotal":235499520,"rss":331370496}}
+{"timestamp":"2026-04-11T10:53:39.772Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.50949412345936,"heapUsed":232764096,"heapTotal":236285952,"rss":334647296}}
+{"timestamp":"2026-04-11T10:58:39.775Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.24740434441387,"heapUsed":236328872,"heapTotal":238120960,"rss":336875520}}
+{"timestamp":"2026-04-11T11:03:39.781Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.67987873095497,"heapUsed":242737976,"heapTotal":245985280,"rss":346050560}}
+{"timestamp":"2026-04-11T11:08:39.782Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":97.943042614981,"heapUsed":245803752,"heapTotal":250966016,"rss":349589504}}
+{"timestamp":"2026-04-11T11:13:39.784Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":92.52268482381803,"heapUsed":233655752,"heapTotal":252538880,"rss":350900224}}
+{"timestamp":"2026-04-11T11:15:12.123Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T11:16:44.227Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T11:18:44.233Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.40136876475339,"heapUsed":227091592,"heapTotal":230780928,"rss":331649024}}
+{"timestamp":"2026-04-11T11:23:44.233Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.88598116763951,"heapUsed":228987656,"heapTotal":231567360,"rss":333484032}}
+{"timestamp":"2026-04-11T11:28:44.233Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.04522640841957,"heapUsed":229356416,"heapTotal":231567360,"rss":333615104}}
+{"timestamp":"2026-04-11T11:33:44.236Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.13771612717785,"heapUsed":229570592,"heapTotal":231567360,"rss":333746176}}
+{"timestamp":"2026-04-11T11:38:44.239Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.06324439819905,"heapUsed":232514400,"heapTotal":234713088,"rss":336891904}}
+{"timestamp":"2026-04-11T11:43:44.248Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":97.93122886737724,"heapUsed":233708224,"heapTotal":238645248,"rss":337154048}}
+{"timestamp":"2026-04-11T11:48:44.250Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.77987010629028,"heapUsed":236769248,"heapTotal":239693824,"rss":339906560}}
+{"timestamp":"2026-04-11T11:53:44.254Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":99.08153209905943,"heapUsed":236453368,"heapTotal":238645248,"rss":340168704}}
+{"timestamp":"2026-04-11T12:01:59.284Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T12:03:59.291Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.75669397088552,"heapUsed":224105200,"heapTotal":226926592,"rss":327573504}}
+{"timestamp":"2026-04-11T12:08:59.296Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.77792884943028,"heapUsed":224412328,"heapTotal":227188736,"rss":327573504}}
+{"timestamp":"2026-04-11T12:13:59.297Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.81798365214726,"heapUsed":224503328,"heapTotal":227188736,"rss":327704576}}
+{"timestamp":"2026-04-11T12:18:59.302Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.8588553967746,"heapUsed":224596184,"heapTotal":227188736,"rss":327704576}}
+{"timestamp":"2026-04-11T12:19:16.606Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T12:19:44.765Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
+{"timestamp":"2026-04-11T12:21:44.769Z","level":"warning","message":"[ALERT] High memory usage detected","context":{"heapUsagePercent":98.6203115410996,"heapUsed":223795712,"heapTotal":226926592,"rss":326160384}}
+{"timestamp":"2026-04-11T12:22:38.931Z","level":"warning","message":"No encryption key provided, generating temporary key. Set ENCRYPTION_KEY in environment variables for production."}
