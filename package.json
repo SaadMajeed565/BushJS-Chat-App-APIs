@@ -9,13 +9,12 @@
     "start": "node dist/src/app.js",
     "dev": "nodemon",
     "migrate": "ts-node -r tsconfig-paths/register scripts/migrate.ts",
-    "bush:console": "bushjs-console",
     "test": "jest",
-    "monitor:health": "curl -s http://localhost:3000/health | jq .",
-    "backup:create": "ts-node -e \"import { backupService } from 'bushjs'; backupService.createFullBackup().then(r => console.log(r.success ? 'Backup created:' : 'Backup failed:', r.path || r.error))\"",
-    "backup:list": "ts-node -e \"import { backupService } from 'bushjs'; console.table(backupService.listBackups())\"",
-    "backup:cleanup": "ts-node -e \"import { backupService } from 'bushjs'; backupService.cleanupOldBackups(30).then(() => console.log('Old backups cleaned up'))\"",
-    "monitor:metrics": "ts-node -e \"import { monitoring } from 'bushjs'; console.log(JSON.stringify(monitoring.getPerformanceStats(), null, 2))\""
+    "monitor:health": "node bush monitor:health",
+    "backup:create": "node bush backup:create",
+    "backup:list": "node bush backup:list",
+    "backup:cleanup": "node bush backup:cleanup",
+    "monitor:metrics": "node bush monitor:metrics"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
